@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade 7 Math: Linear Inequalities</title>
+    <style>
+        :root {
+            --primary: #4f46e5;
+            --primary-light: #e0e7ff;
+            --text: #1f2937;
+            --bg: #f9fafb;
+            --card-bg: #ffffff;
+            --accent: #f59e0b;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--bg);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 24px;
+            border-radius: 12px;
+            margin-bottom: 24px;
+        }
+
+        h1 {
+            margin: 0 0 8px 0;
+            font-size: 1.8rem;
+        }
+
+        .subtitle {
+            margin: 0;
+            opacity: 0.9;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 20px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: var(--primary);
+            margin-top: 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        th {
+            background-color: var(--primary-light);
+            color: var(--primary);
+        }
+
+        .step-list {
+            padding-left: 20px;
+        }
+
+        .step-list li {
+            margin-bottom: 8px;
+        }
+
+        .example-box {
+            background-color: #f3f4f6;
+            border-left: 4px solid var(--primary);
+            padding: 16px;
+            border-radius: 0 8px 8px 0;
+            margin-top: 12px;
+        }
+
+        .warning-box {
+            background-color: #fffbeeb;
+            border-left: 4px solid var(--accent);
+            padding: 16px;
+            border-radius: 0 8px 8px 0;
+            margin-top: 12px;
+        }
+
+        .practice-item {
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            padding: 12px 16px;
+            border-radius: 8px;
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Linear Inequalities</h1>
+        <p class="subtitle">Grade 7 Mathematics</p>
+    </header>
+
+    <div class="card">
+        <h2>1. What is an Inequality?</h2>
+        <p>An <strong>inequality</strong> shows that two values are not equal, or compares their sizes using inequality symbols.</p>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Symbol</th>
+                    <th>Meaning</th>
+                    <th>Example</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>&gt;</strong></td>
+                    <td>Greater than</td>
+                    <td>x &gt; 5</td>
+                </tr>
+                <tr>
+                    <td><strong>&lt;</strong></td>
+                    <td>Less than</td>
+                    <td>x &lt; 3</td>
+                </tr>
+                <tr>
+                    <td><strong>&ge;</strong></td>
+                    <td>Greater than or equal to</td>
+                    <td>x &ge; 10</td>
+                </tr>
+                <tr>
+                    <td><strong>&le;</strong></td>
+                    <td>Less than or equal to</td>
+                    <td>x &le; 2</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="card">
+        <h2>2. How to Solve One-Step Inequalities</h2>
+        <p>Solve linear inequalities just like regular linear equations—by isolating the variable using inverse operations.</p>
+        
+        <ol class="step-list">
+            <li>Identify the operation happening to the variable.</li>
+            <li>Perform the inverse (opposite) operation on <strong>both sides</strong>.</li>
+            <li>Keep the inequality symbol the same direction.</li>
+        </ol>
+
+        <div class="example-box">
+            <strong>Example 1: Addition</strong><br>
+            Solve: <code>x + 4 &gt; 9</code><br>
+            Subtract 4 from both sides: <code>x + 4 - 4 &gt; 9 - 4</code><br>
+            <strong>Answer: <code>x &gt; 5</code></strong>
+        </div>
+
+        <div class="example-box">
+            <strong>Example 2: Multiplication</strong><br>
+            Solve: <code>3x &le; 12</code><br>
+            Divide both sides by 3: <code>3x / 3 &le; 12 / 3</code><br>
+            <strong>Answer: <code>x &le; 4</code></strong>
+        </div>
+
+        <div class="warning-box">
+            <strong>Golden Rule:</strong> If you multiply or divide both sides by a <em>negative number</em>, you must <strong>flip the inequality sign</strong> (e.g., <code>&gt;</code> becomes <code>&lt;</code>).
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>3. Practice Problems</h2>
+        <div class="practice-item">1. Solve: <code>x - 7 &lt; 10</code></div>
+        <div class="practice-item">2. Solve: <code>2x &ge; 14</code></div>
+        <div class="practice-item">3. Solve: <code>x / 5 &gt; 3</code></div>
+    </div>
+</div>
+
+</body>
+</html>
